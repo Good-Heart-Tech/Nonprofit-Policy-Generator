@@ -66,3 +66,16 @@
 @media (prefers-reduced-motion: reduce) {
   .ght-btn { transition: none; }
 }
+
+.skip-link {
+  position: absolute;
+  z-index: 1000;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.65rem 0.8rem;
+  color: #111;
+  background: #fff;
+  outline: 3px solid #111;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: translateY(0); }

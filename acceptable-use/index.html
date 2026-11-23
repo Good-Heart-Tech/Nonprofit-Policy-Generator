@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nonprofit Acceptable Use Policy Generator</title>
+    <meta name="description" content="Draft an acceptable use policy for your nonprofit&#x27;s technology and accounts with an interactive Good Heart Tech questionnaire.">
+    <link rel="canonical" href="https://policy.nonprofittools.org/acceptable-use/">
     <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg">
     <link rel="icon" type="image/x-icon" href="../assets/favicon/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
@@ -12,16 +14,17 @@
     <link rel="stylesheet" href="../ght-variables.css">
     <link rel="stylesheet" href="../ght-buttons.css">
     <link rel="stylesheet" href="../shared/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/policy-icons.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="header-content">
             <h1>Nonprofit Acceptable Use Policy Generator</h1>
         </div>
         <div class="header-nav">
             <a href="../" class="ght-btn back-btn-header">
-                <i class="fas fa-arrow-left"></i> Back to Home
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Home
             </a>
             <div class="provider">
                 <span>Provided by</span>
@@ -32,21 +35,21 @@
         </div>
     </header>
 
-    <main class="main-content">
+    <main id="main-content" tabindex="-1" class="main-content">
         <div class="wizard-container" id="wizard-container">
             <!-- Introduction -->
             <div class="intro-section">
                 <h4>An Acceptable Use Policy defines how staff, volunteers, and contractors may use your organization's technology and resources, and what is off-limits.</h4>
                 <div class="info-bubble">
                     <div class="info-icon">
-                        <i class="fas fa-info-circle"></i>
+                        <i class="fas fa-info-circle" aria-hidden="true"></i>
                     </div>
                     <div class="info-content">
                         Have everyone who uses your organization's email, network, devices, or software read and acknowledge this policy, ideally during onboarding.
                     </div>
                 </div>
 
-                <a href="../disclaimer.html" class="ght-btn disclaimer-btn"><i class="fas fa-exclamation-circle"></i> View our full disclaimer before using this tool.</a>
+                <a href="../disclaimer.html" class="ght-btn disclaimer-btn"><i class="fas fa-exclamation-circle" aria-hidden="true"></i> View our full disclaimer before using this tool.</a>
             </div>
 
             <!-- Progress Bar -->
@@ -77,10 +80,10 @@
                     </div>
                     <div class="form-group">
                         <label for="contact-email">What email address should staff contact with questions about this policy? <span class="required">*</span></label>
-                        <input type="email" id="contact-email" placeholder="e.g., it@yournonprofit.org" required>
+                        <input type="email" id="contact-email" placeholder="e.g., it@example.org" required>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="2">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="2">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -120,8 +123,8 @@
                         <textarea id="resource-other" name="resource-other" rows="2" placeholder="e.g., shared printers, phone systems"></textarea>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="1"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="3">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="1"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="3">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -166,8 +169,8 @@
                         <textarea id="prohibited-other" name="prohibited-other" rows="2" placeholder="e.g., cryptocurrency mining, running a personal business"></textarea>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="2"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="4">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="2"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="4">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -194,8 +197,8 @@
                         <textarea id="monitoring-details" name="monitoring-details" rows="3" placeholder="e.g., email is scanned for security threats, device activity may be logged by our IT provider"></textarea>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="3"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="5">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="3"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="5">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -218,8 +221,8 @@
                         </div>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="4"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn generate-btn" id="generate-policy">Generate Policy <i class="fas fa-file-alt"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="4"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn generate-btn" id="generate-policy">Generate Policy <i class="fas fa-file-alt" aria-hidden="true"></i></button>
                     </div>
                 </div>
             </div>
@@ -228,25 +231,25 @@
         <!-- Toggle Button for Wizard -->
         <div class="toggle-wizard-container" id="toggle-wizard-container" style="display: none;">
             <button class="ght-btn btn toggle-wizard-btn" id="toggle-wizard-btn">
-                <i class="fas fa-chevron-down"></i> Show/Hide Form
+                <i class="fas fa-chevron-down" aria-hidden="true"></i> Show/Hide Form
             </button>
         </div>
 
         <!-- Generated Policy Display Section -->
         <div class="policy-display" id="policy-display" style="display: none;">
             <div id="success-message" class="success-message">
-                <i class="fas fa-check-circle"></i> Your acceptable use policy has been generated successfully!
+                <i class="fas fa-check-circle" aria-hidden="true"></i> Your acceptable use policy has been generated successfully!
             </div>
 
             <div class="copy-buttons">
                 <button class="ght-btn btn copy-btn" data-format="plaintext">
-                    <i class="fas fa-file-alt"></i> Copy as Plain Text
+                    <i class="fas fa-file-alt" aria-hidden="true"></i> Copy as Plain Text
                 </button>
                 <button class="ght-btn btn copy-btn" data-format="markdown">
-                    <i class="fa-brands fa-markdown"></i> Copy as Markdown
+                    <i class="fa-brands fa-markdown" aria-hidden="true"></i> Copy as Markdown
                 </button>
                 <button class="ght-btn btn copy-btn" data-format="richtext">
-                    <i class="fa-solid fa-code"></i> Copy as HTML
+                    <i class="fa-solid fa-code" aria-hidden="true"></i> Copy as HTML
                 </button>
             </div>
 

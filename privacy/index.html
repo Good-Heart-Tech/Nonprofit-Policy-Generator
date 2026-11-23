@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nonprofit Privacy Policy Generator</title>
+    <meta name="description" content="Build a starting draft of your nonprofit&#x27;s privacy and cookies policy by answering questions about your website and data practices.">
+    <link rel="canonical" href="https://policy.nonprofittools.org/privacy/">
     <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg">
     <link rel="icon" type="image/x-icon" href="../assets/favicon/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
@@ -12,16 +14,17 @@
     <link rel="stylesheet" href="../ght-variables.css">
     <link rel="stylesheet" href="../ght-buttons.css">
     <link rel="stylesheet" href="../shared/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/policy-icons.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="header-content">
             <h1>Nonprofit Privacy Policy Generator</h1>
         </div>
         <div class="header-nav">
             <a href="../" class="ght-btn back-btn-header">
-                <i class="fas fa-arrow-left"></i> Back to Home
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Home
             </a>
             <div class="provider">
                 <span>Provided by</span>
@@ -32,21 +35,21 @@
         </div>
     </header>
 
-    <main class="main-content">
+    <main id="main-content" tabindex="-1" class="main-content">
         <div class="wizard-container" id="wizard-container">
             <!-- Introduction -->
             <div class="intro-section">
                 <h4>A Privacy Policy should explain how an organization handles personal data and cookies, and inform users of their rights and data management options.</h4>
                 <div class="info-bubble">
                     <div class="info-icon">
-                        <i class="fas fa-info-circle"></i>
+                        <i class="fas fa-info-circle" aria-hidden="true"></i>
                     </div>
                     <div class="info-content">
                         If folks from the European Union (EU) visit your website, GPDR applies to your organization, and <a href="https://gdpr.eu/cookies/#:~:text=Receive%20users%E2%80%99%20consent%20before%20you%20use%20any%20cookies%20except%20strictly%20necessary%20cookies.">you'll need a cookie consent banner</a>—not just a privacy policy. Users must be able to accept, reject, or manage non-essential cookies before they're stored. <a href="https://ico.org.uk/media/for-organisations/documents/1545/cookies_guidance.pdf" target="_blank" rel="noopener">Technical details here.</a>
                     </div>
                 </div>
 
-                <a href="../disclaimer.html" class="ght-btn disclaimer-btn"><i class="fas fa-exclamation-circle"></i> View our full disclaimer before using this tool.</a>
+                <a href="../disclaimer.html" class="ght-btn disclaimer-btn"><i class="fas fa-exclamation-circle" aria-hidden="true"></i> View our full disclaimer before using this tool.</a>
             </div>
 
             <!-- Progress Bar -->
@@ -80,7 +83,7 @@
                         <div class="validation-message" id="url-validation-message"></div>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="2">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="2">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -149,8 +152,8 @@
                         </div>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="1"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="3">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="1"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="3">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -165,7 +168,7 @@
                             Essential/Functional Cookies
                             <div class="info-bubble small">
                                 <div class="info-icon">
-                                    <i class="fas fa-info-circle"></i>
+                                    <i class="fas fa-info-circle" aria-hidden="true"></i>
                                 </div>
                                 <div class="info-content">
                                     Necessary for your website to function properly. They enable basic features like page navigation, secure areas, and remembering user preferences.
@@ -178,7 +181,7 @@
                             Analytics Cookies (e.g., Google Analytics)
                             <div class="info-bubble small">
                                 <div class="info-icon">
-                                    <i class="fas fa-info-circle"></i>
+                                    <i class="fas fa-info-circle" aria-hidden="true"></i>
                                 </div>
                                 <div class="info-content">
                                     Help you understand how visitors interact with your website by collecting anonymous data about page visits and user behavior.
@@ -191,7 +194,7 @@
                             Marketing/Advertising Cookies
                             <div class="info-bubble small">
                                 <div class="info-icon">
-                                    <i class="fas fa-info-circle"></i>
+                                    <i class="fas fa-info-circle" aria-hidden="true"></i>
                                 </div>
                                 <div class="info-content">
                                     Track visitors across websites to display relevant advertisements and measure campaign effectiveness.
@@ -204,7 +207,7 @@
                             Social Media Cookies
                             <div class="info-bubble small">
                                 <div class="info-icon">
-                                    <i class="fas fa-info-circle"></i>
+                                    <i class="fas fa-info-circle" aria-hidden="true"></i>
                                 </div>
                                 <div class="info-content">
                                     Enable social media features on your website, such as sharing content or using social login options.
@@ -217,7 +220,7 @@
                             We Don't Use Cookies
                             <div class="info-bubble small">
                                 <div class="info-icon">
-                                    <i class="fas fa-info-circle"></i>
+                                    <i class="fas fa-info-circle" aria-hidden="true"></i>
                                 </div>
                                 <div class="info-content">
                                     Select this if your website doesn't use any cookies or tracking technologies.
@@ -226,8 +229,8 @@
                         </label>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="2"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="4">Continue <i class="fas fa-arrow-right"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="2"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn next-btn" data-next="4">Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
@@ -236,11 +239,11 @@
                     <h2>Contact Information</h2>
                     <div class="form-group">
                         <label for="contact-email">What email address should users contact for privacy inquiries? <span class="required">*</span></label>
-                        <input type="email" id="contact-email" placeholder="e.g., privacy@yournonprofit.org" required>
+                        <input type="email" id="contact-email" placeholder="e.g., privacy@example.org" required>
                     </div>
                     <div class="button-row">
-                        <button class="ght-btn btn back-btn" data-prev="3"><i class="fas fa-arrow-left"></i> Back</button>
-                        <button class="ght-btn ght-btn--primary btn generate-btn" id="generate-policy">Generate Policy <i class="fas fa-file-alt"></i></button>
+                        <button class="ght-btn btn back-btn" data-prev="3"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back</button>
+                        <button class="ght-btn ght-btn--primary btn generate-btn" id="generate-policy">Generate Policy <i class="fas fa-file-alt" aria-hidden="true"></i></button>
                     </div>
                 </div>
             </div>
@@ -249,25 +252,25 @@
         <!-- Toggle Button for Wizard -->
         <div class="toggle-wizard-container" id="toggle-wizard-container" style="display: none;">
             <button class="ght-btn btn toggle-wizard-btn" id="toggle-wizard-btn">
-                <i class="fas fa-chevron-down"></i> Show/Hide Form
+                <i class="fas fa-chevron-down" aria-hidden="true"></i> Show/Hide Form
             </button>
         </div>
 
         <!-- Generated Policy Display Section -->
         <div class="policy-display" id="policy-display" style="display: none;">
             <div id="success-message" class="success-message">
-                <i class="fas fa-check-circle"></i> Your privacy policy has been generated successfully!
+                <i class="fas fa-check-circle" aria-hidden="true"></i> Your privacy policy has been generated successfully!
             </div>
 
             <div class="copy-buttons">
                 <button class="ght-btn btn copy-btn" data-format="plaintext">
-                    <i class="fas fa-file-alt"></i> Copy as Plain Text
+                    <i class="fas fa-file-alt" aria-hidden="true"></i> Copy as Plain Text
                 </button>
                 <button class="ght-btn btn copy-btn" data-format="markdown">
-                    <i class="fa-brands fa-markdown"></i> Copy as Markdown
+                    <i class="fa-brands fa-markdown" aria-hidden="true"></i> Copy as Markdown
                 </button>
                 <button class="ght-btn btn copy-btn" data-format="richtext">
-                    <i class="fa-solid fa-code"></i> Copy as HTML
+                    <i class="fa-solid fa-code" aria-hidden="true"></i> Copy as HTML
                 </button>
             </div>
 

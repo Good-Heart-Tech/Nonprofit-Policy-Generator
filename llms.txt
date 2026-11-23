@@ -1,0 +1,11 @@
+# Nonprofit Policy Generator
+
+> Good Heart Tech provides guided tools to help nonprofits draft starting policies for review. The tools do not provide legal advice.
+
+## Public tools
+
+- [Nonprofit Policy Generator](https://policy.nonprofittools.org/): Choose a policy wizard.
+- [Privacy and Cookies Policy Generator](https://policy.nonprofittools.org/privacy/): Draft a policy for website privacy and data practices.
+- [Acceptable Use Policy Generator](https://policy.nonprofittools.org/acceptable-use/): Draft rules for how people use nonprofit technology.
+- [AI Use Policy Generator](https://policy.nonprofittools.org/ai-use/): Draft guidelines for how staff use AI tools.
+- [Mobile Device Policy Generator](https://policy.nonprofittools.org/mobile-device/): Draft rules for devices used for nonprofit work.
